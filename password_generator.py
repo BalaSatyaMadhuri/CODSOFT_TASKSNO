@@ -24,4 +24,6 @@ else:
     random.shuffle(password)
 
     password = "".join(password)
-    
+
+    print("Password: ", password)
+
