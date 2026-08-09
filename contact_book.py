@@ -60,7 +60,7 @@ def update_contact():
     
     for contact in contacts:
         if (contact['name'].lower() == update.lower()):
-            contact['phone'] = input("Enter new phone: ")
+            contact['phone'] = input("Enter new phone number: ")
             contact['email'] = input("Enter new email: ")
             contact['address'] = input("Enter new address: ")
             print("\nContact updated successfully!")
